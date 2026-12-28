@@ -54,7 +54,7 @@ const find = id => [...S.published, ...CASES].find(c => c.id === id);
 const dom = id => DOMAINS.find(d => d.id === id);
 const can = n => S.role >= n;
 const icon = {
-  clip: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M2 14h20v5H2z"/><path d="M4 14c0-5 9-7 14 0"/></svg>',
+  clip: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8v9.5a4 4 0 0 0 8 0V6.2a2.7 2.7 0 0 0-5.4 0V17a1.3 1.3 0 0 0 2.6 0V8.5"/></svg>',
   search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>'
 };
 const age = c => {
@@ -361,7 +361,7 @@ P.about = () => `<div class="band"><div class="in">${bandHead('About CLIP', 'CLI
 
 /* ---------- frame ---------- */
 const NAV = () => [['library', 'Library'], ...(can(1) ? [['clips', 'My clips', Object.keys(S.clips).length], ['plan', 'Plan']] : []), ['innovators', 'Innovators'], ...(can(3) ? [['review', 'Review', S.queue.filter(x => x.st === 'waiting').length]] : []), ...(can(4) ? [['steward', 'Stewardship']] : []), ['about', 'About']];
-const LOGO = '<svg viewBox="0 0 70 26" aria-hidden="true"><path d="M10 9c4-8 18-8 24 0z" fill="#9AA3B4"/><rect y="9" width="70" height="13" rx="2.5" fill="#C3CAD6"/><rect y="16" width="70" height="6" rx="2.5" fill="#98A1B2"/><rect x="42" y="6" width="22" height="18" rx="1.5" fill="#fff" stroke="#6D7588" stroke-width="1.5"/><path d="M43 7h20v5H43zM43 18h20v5H43z" fill="#C4202E"/></svg>';
+const LOGO = '<svg viewBox="0 0 32 34" aria-hidden="true"><path class="pg" d="M4 9.5A2.5 2.5 0 0 1 6.5 7h19A2.5 2.5 0 0 1 28 9.5v20a2.5 2.5 0 0 1-2.5 2.5h-19A2.5 2.5 0 0 1 4 29.5z"/><path class="ln" d="M18.5 14H23M18.5 19H23M9 25.5h14"/><path class="pc" d="M8.5 7.5v9.2a3.7 3.7 0 0 0 7.4 0V5.3a2.5 2.5 0 0 0-5 0v11a1.2 1.2 0 0 0 2.4 0V7.8"/></svg>';
 let route = 'home', arg = '', canSave = null;
 const frame = () => {
   $('#demo').innerHTML = `<div class="in"><label>View as <select id="role" data-in="role">${ROLES.map((r, i) => `<option value="${i}" ${S.role === i ? 'selected' : ''}>${r.n}</option>`).join('')}</select></label><span>${ROLES[S.role].d}</span><button class="go sp" data-act="tour">${S.tour >= 0 ? 'Demo running' : 'Run the demo'}</button><button data-act="reset">Reset</button></div>`;

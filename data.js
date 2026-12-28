@@ -267,7 +267,7 @@ const CASES = [
   agency: 'Internal Revenue Service', where: 'Office of the Chief Procurement Officer',
   big: '3 days', bigLabel: 'to modify contracts that would have taken more than a year of work hours',
   summary: 'With nine days to a legal deadline, the IRS gave an existing software bot a new job.',
-  evidence: 'press', stage: 1, newest: '2021-03',
+  evidence: 'agency', stage: 1, newest: '2021-03',
   tags: ['automation', 'robotic process automation', 'bot', 'contract modification', 'section 889', 'paperwork'],
   challenge: 'A new law on telecommunications equipment meant contracts had to change. The IRS had about 2,700 active contracts, nine days left and about two hours of work for each change.',
   did: 'Staff used product codes to cut the list to 1,466 contracts. Then they took a bot that already corrected contract data and tested it on the new task. They ran it outside the normal routing system and gave each contract a unique identifier so every change could be traced.',
@@ -284,8 +284,9 @@ const CASES = [
   skip: ['Each item needs judgment', 'You cannot trace what the tool changed'],
   measure: 'Hours saved, errors found on review, and days to finish',
   allies: ['Contracting officer', 'Automation team', 'Legal', 'Contractor liaison'],
-  facts: [['1,466', 'contracts changed, from 2,700 active', 0], ['2 hours', 'of manual work for each one', 0], ['9 days', 'between the plan and the deadline', 0]],
+  facts: [['1,466', 'contracts changed, from 2,700 active', 0], ['2 hours', 'of manual work for each one', 0], ['9 days', 'to finish the plan before the deadline', 1]],
   sources: [
+    { t: 'Working to change IRS acquisition culture', p: 'Internal Revenue Service', d: 'January 2021', u: 'https://www.irs.gov/about-irs/working-to-change-irs-acquisition-culture-from-risk-avoidance-to-innovation-speed-and-agility', k: 'Agency' },
     { t: 'IRS procurement chief pushes intelligent risk taking in bot rollout', p: 'Federal News Network', d: 'March 2021', u: 'https://federalnewsnetwork.com/automation/2021/03/irs-procurement-chief-pushes-intelligent-risk-taking-in-bot-rollout/', k: 'Press' }
   ],
   contact: { t: 'IRS procurement', u: 'https://www.irs.gov/about-irs/procurement/about-pilot-irs' },

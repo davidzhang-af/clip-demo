@@ -47,7 +47,7 @@ svg{display:block;max-width:100%}.art{width:100%;height:100%}
 /* top bar */
 .top{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--line);padding:0 var(--gut)}
 .top .in{display:flex;align-items:center;gap:8px 26px;min-height:68px}
-.logo{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;font-weight:800;font-size:27px;letter-spacing:-.03em}.logo svg{width:70px;height:26px}
+.logo{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;font-weight:800;font-size:27px;letter-spacing:-.03em}.logo svg{width:34px;height:36px;overflow:visible;fill:none;stroke-linecap:round;stroke-linejoin:round}.logo .pg{fill:#fff;stroke:#333E98;stroke-width:2}.logo .ln{stroke:#333E98;stroke-width:2}.logo .pc{stroke:#C4202E;stroke-width:2.2}
 .top nav{display:flex;flex-wrap:wrap;gap:0 22px}.top nav a{display:flex;align-items:center;gap:7px;min-height:48px;color:var(--ink);text-decoration:none;font-weight:600;border-bottom:4px solid transparent;border-top:4px solid transparent}
 .top nav a:hover{border-bottom-color:var(--line)}.top nav a[aria-current]{border-bottom-color:var(--redfill)}
 .n{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:11px;background:var(--redfill);color:#fff;font-size:13px;font-weight:700}
@@ -58,8 +58,7 @@ svg{display:block;max-width:100%}.art{width:100%;height:100%}
 .clip .bar{display:flex;align-items:center;gap:8px;height:38px;padding:0 13px 0 10px;border-radius:4px;background:#fff;color:#14172E;border:2px solid #14172E;font-weight:700;font-size:15px}
 .clip svg{width:21px;height:21px}
 .clip[aria-pressed=true]{animation:snap .34s cubic-bezier(.3,1.5,.6,1)}
-.clip[aria-pressed=true] .bar{background:linear-gradient(#F4F6FA,#BCC3D0 46%,#98A1B2 54%,#D7DCE5);border-color:#5D6577;box-shadow:0 5px 0 -1px rgba(10,12,34,.38)}
-.clip[aria-pressed=true] .bar::after{content:"";width:20px;height:13px;border-radius:1px;background:linear-gradient(#C4202E 0 33%,#fff 33% 66%,#C4202E 66%)}
+.clip[aria-pressed=true] .bar{background:#F6DF9F}
 @keyframes snap{from{transform:translateY(-22px) rotate(-5deg)}}
 
 /* home */
@@ -143,7 +142,7 @@ footer{background:var(--deep);color:#E3E6F7;font-size:15px}footer a{color:#fff}f
 
 @media (max-width:1020px){.lib,.read,.work,.queue{grid-template-columns:minmax(0,1fr)}.sticky{position:static;max-height:none}.four{grid-template-columns:repeat(2,minmax(0,1fr))}.nums .in{grid-template-columns:repeat(3,minmax(0,1fr))}.nums .k:first-child{grid-column:1/-1}.nums .k:nth-child(2){border:0;padding:0}.idx a{grid-template-columns:96px minmax(0,1fr) 150px}.idx .e{display:none}
 .fil details>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0 28px}.top .in{flex-wrap:wrap;padding-top:8px;gap:0 20px}.top nav{order:3;width:100%;overflow-x:auto;position:relative;flex-wrap:nowrap}.top nav a{flex:none}}
-@media (max-width:760px){.hero .in,.cov .in,.two,.three{grid-template-columns:minmax(0,1fr)}.cov .pic{order:-1;margin-inline:calc(var(--gut)*-1);margin-top:calc(clamp(34px,4.6vw,68px)*-1)}.idx a{grid-template-columns:84px minmax(0,1fr);align-items:start}.idx .r{grid-column:2}.nums .in{grid-template-columns:minmax(0,1fr)}.nums .k{border:0;padding:0}.todo li{grid-template-columns:24px minmax(0,1fr)}.todo li .inp{grid-column:2}.res li{grid-template-columns:minmax(0,1fr)}.demo .sp{margin:0}.logo svg{width:56px}.bars li{grid-template-columns:112px minmax(0,1fr) 40px}
+@media (max-width:760px){.hero .in,.cov .in,.two,.three{grid-template-columns:minmax(0,1fr)}.cov .pic{order:-1;margin-inline:calc(var(--gut)*-1);margin-top:calc(clamp(34px,4.6vw,68px)*-1)}.idx a{grid-template-columns:84px minmax(0,1fr);align-items:start}.idx .r{grid-column:2}.nums .in{grid-template-columns:minmax(0,1fr)}.nums .k{border:0;padding:0}.todo li{grid-template-columns:24px minmax(0,1fr)}.todo li .inp{grid-column:2}.res li{grid-template-columns:minmax(0,1fr)}.demo .sp{margin:0}.bars li{grid-template-columns:112px minmax(0,1fr) 40px}
 .stackt thead{display:none}.stackt tr{display:grid;padding-block:12px;border-top:1px solid var(--line)}.stackt td,.stackt th{border:0;padding:3px 0}.stackt td[data-l]::before{content:attr(data-l) ": ";font-weight:700}.tour .in{grid-template-columns:1fr;padding-block:12px}.tour p{font-size:15px}.tour .row{justify-content:space-between}}
 @media (max-width:480px){.four{grid-template-columns:minmax(0,1fr)}.ask{flex-direction:column}.prose p{font-size:18px}}
 
