@@ -517,6 +517,5 @@ addEventListener('hashchange', () => { if (dlg.open) dlg.close(); menu = false; 
 /* ---------- boot ---------- */
 const start = () => { load(); undo(); readHash(); render(); };
 start();
-if (self.claude?.use) self.claude.use('downloads').then(d => { if (d) { canSave = x => d.save(x); const b = $('#saveplan'); if (b) b.hidden = false; } }).catch(() => {});
-else canSave = async ({ filename, data }) => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([data], { type: 'text/markdown' })); a.download = filename; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); };
+canSave = async ({ filename, data }) => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([data], { type: 'text/markdown' })); a.download = filename; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); };
 }
