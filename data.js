@@ -486,16 +486,16 @@ const VIDEO = { length: 'A little over 2 minutes', steps: [
   [0.0, 'Search in everyday words', 'Type the problem. No special terms needed.'],
   [9.2, 'Get a case with its source', 'The answer is copied from the case and names its source.'],
   [13.8, 'Clip it', 'Save a case to My clips.'],
-  [18.5, 'See what changed', 'Results come with links to check them.'],
+  [18.6, 'See what changed', 'Results come with links to check them.'],
   [26.3, 'Learn what went wrong', 'Every case has to include it.'],
   [34.0, 'Judge the evidence', 'Who reported the result, and how old it is.'],
-  [40.8, 'Compare cases', 'Side by side, before you choose.'],
-  [54.1, 'Make a pilot plan', 'Steps, owners and a target, ready to copy.'],
-  [68.2, 'Report back', 'Say whether it worked, for the next team.'],
-  [79.7, 'Share a case safely', 'Sensitive content is caught as you type.'],
-  [88.7, 'Two people approve it', 'Nothing goes live on one opinion.'],
-  [105.0, 'Keep it current', 'Stewards see old sources and missing topics.'],
-  [116.6, 'Pick the look', 'The same cases and features in five designs.']
+  [41.0, 'Compare cases', 'Side by side, before you choose.'],
+  [54.2, 'Make a pilot plan', 'Steps, owners and a target, ready to copy.'],
+  [68.3, 'Report back', 'Say whether it worked, for the next team.'],
+  [79.8, 'Share a case safely', 'Sensitive content is caught as you type.'],
+  [88.9, 'Two people approve it', 'Nothing goes live on one opinion.'],
+  [105.1, 'Keep it current', 'Stewards see old sources and missing topics.'],
+  [116.7, 'Pick the look', 'The same cases and features in five designs.']
 ] };
 
 /* What the Accessibility page says. Keep it true: change it only after a check is run again. */

@@ -26,7 +26,7 @@ const fresh = () => ({
   notes: { passport: 'Sample note. Ask whether our intake staff can process online requests today.', 'pilot-irs': 'Sample note. Try this for the records scanning problem.' },
   useful: {}, follow: { 'd-acq': true }, compare: [], reuse: {}, asks: {}, plan: null, draft: {}, sent: null,
   queue: [
-    { id: 'q1', by: 'VA contributor, sample submission of a real case', at: '2026-12-18', c: QUEUED, ok: 1, checks: {}, st: 'waiting' },
+    { id: 'q1', by: 'VA contributor, sample submission', at: '2026-12-18', c: QUEUED, ok: 1, checks: {}, st: 'waiting' },
     { id: 'q2', by: 'Made up example', at: '2026-12-22', c: SAMPLE_WEAK, ok: 0, checks: {}, st: 'waiting' }
   ],
   open: 'q1', published: [], archived: {}, checked: {}, noms: [], wanted: [],
