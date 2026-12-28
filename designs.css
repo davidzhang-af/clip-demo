@@ -196,11 +196,13 @@
 [data-design="workbench"] .loop li{border-top-width:3px}
 [data-design="workbench"] .toc + .prose section{max-width:760px}
 [data-design="workbench"] .looks li{padding:20px 0}
-@media (min-width:1021px){[data-design="workbench"] body{grid-template:"demo demo"
+@media (min-width:1021px){[data-design="workbench"] body{grid-template:"note note"
+                   "demo demo"
                    "top main"
                    "top tray"
                    "top foot" 1fr
                    / 226px minmax(0, 1fr);align-content:start;display:grid;}
+  [data-design="workbench"] .notice{grid-area:note;}
   [data-design="workbench"] .demo{grid-area:demo;}
   [data-design="workbench"] main{grid-area:main;}
   [data-design="workbench"] #tray{grid-area:tray;}

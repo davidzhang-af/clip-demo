@@ -484,7 +484,7 @@ const TASK_PROMPTS = ['speed up hiring', 'buy software faster', 'stop phishing',
 /* The video on the Video page. Times are in seconds. */
 const VIDEO = { length: 'A little over 2 minutes', steps: [
   [0.0, 'Search in everyday words', 'Type the problem. No special terms needed.'],
-  [9.2, 'Get a real case', 'The answer is copied from the case and names its source.'],
+  [9.2, 'Get a case with its source', 'The answer is copied from the case and names its source.'],
   [13.8, 'Clip it', 'Save a case to My clips.'],
   [18.5, 'See what changed', 'Results come with links to check them.'],
   [26.3, 'Learn what went wrong', 'Every case has to include it.'],

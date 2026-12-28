@@ -201,3 +201,7 @@ legend{padding:0}
 
 .disc{background:var(--tint);color:var(--ontint);border-radius:var(--r);padding:12px 14px;margin-top:14px;font-size:15.5px;line-height:1.45}
 .prose .film{margin-top:16px}.cs{list-style:decimal;padding-inline-start:22px;margin-top:14px}.cs li{padding:3px 0;line-height:1.45}
+
+/* testing notice, on every page */
+.notice{background:var(--tint);color:var(--ontint);padding:8px var(--gut);font-size:15px;line-height:1.4}.notice p{max-width:1240px;margin-inline:auto}.notice a{color:var(--tintlink);font-weight:650;white-space:nowrap}
+@media (forced-colors:active){.notice{border-bottom:1px solid CanvasText}}
