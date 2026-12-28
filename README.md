@@ -1,0 +1,7 @@
+# CLIP demo
+
+CLIP is the Curated Library of Innovation Practices. This is a working prototype for the ACT-IAC Federal Innovation Council, Project 2. It is not an official ACT-IAC or government site.
+
+The site is static. Open `index.html` or serve the folder. Anything a visitor adds stays in their own browser.
+
+Case summaries come from the public sources linked on each page. The agencies have not reviewed them.
