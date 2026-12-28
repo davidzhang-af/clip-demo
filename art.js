@@ -95,6 +95,18 @@ const ART = (() => {
       <circle cx="92" cy="72" r="28" fill="${M}"/><path d="M92 26v-12M92 130v-12M46 72H34M150 72h-12M60 40l-9-9M133 113l-9-9M124 40l9-9M51 113l9-9" stroke="${M}" stroke-width="6"/>
       <path d="M410 44a32 32 0 1 0 26 52 36 36 0 0 1-26-52z" fill="#fff"/>`,
 
+    /* Loose papers go in, one draft comes out, and the open lines stay open */
+    draft: () => `
+      <path d="M0 256h480v44H0z" fill="${X}"/>
+      <g transform="translate(34 92) rotate(-11 40 50)"><rect width="84" height="108" rx="5" fill="${S}"/><path d="M14 24h56M14 42h56M14 60h36" stroke="${S2}" stroke-width="6"/></g>
+      <g transform="translate(92 118) rotate(8 40 50)"><rect width="84" height="108" rx="5" fill="#fff"/><path d="M14 22h56v46H14zM14 38h56M14 53h56M42 22v46" fill="none" stroke="${S2}" stroke-width="4"/><path d="M14 86h36" stroke="${S}" stroke-width="6"/></g>
+      <path d="M204 152h36" stroke="${M}" stroke-width="8"/><path d="M234 136l20 16-20 16z" fill="${M}"/>
+      <rect x="276" y="26" width="168" height="230" rx="8" fill="#fff"/><path d="M276 34a8 8 0 0 1 8-8h152a8 8 0 0 1 8 8v20H276z" fill="${K}"/>
+      <path d="M296 80h128M296 98h104M296 146h128M296 164h88" stroke="${S}" stroke-width="7"/>
+      <rect x="296" y="112" width="92" height="20" rx="4" fill="none" stroke="${R}" stroke-width="4" stroke-dasharray="7 5"/><rect x="296" y="180" width="116" height="20" rx="4" fill="none" stroke="${R}" stroke-width="4" stroke-dasharray="7 5"/>
+      <path d="M296 220l9 9 17-19M334 222h72" fill="none" stroke="${K}" stroke-width="6"/>
+      <g transform="translate(396 168) rotate(38 20 50)"><rect width="22" height="86" rx="3" fill="${R}"/><path d="M0 86h22l-11 24z" fill="${M}"/><rect width="22" height="14" rx="3" fill="${S2}"/></g>`,
+
     generic: () => `
       <rect x="120" y="70" width="240" height="170" rx="6" fill="rgba(255,255,255,.28)"/><rect x="106" y="58" width="240" height="170" rx="6" fill="#fff"/>
       <path d="M134 100h150M134 130h184M134 160h184M134 190h110" stroke="${S}" stroke-width="9"/>`
@@ -118,5 +130,6 @@ const ART_LABEL = {
   meter: 'A short bar marked 13.4 million dollars beside a tall bar marked 40.9 million, with a cable still plugged in.',
   sprint: 'Twelve weekly squares lead to a working phone application.',
   brush: 'A toothbrush between a sun and a moon.',
+  draft: 'Loose papers on the left become one draft on the right, with two boxes left open for a pencil.',
   generic: 'A page of text.'
 };

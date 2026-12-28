@@ -89,7 +89,7 @@ input[type=checkbox],input[type=radio]{width:20px;height:20px;accent-color:var(-
 .card h3 a{color:var(--ink);text-decoration:none}.card h3 a:hover{text-decoration:underline}.card .big{font-size:26px;font-weight:800;letter-spacing:-.02em;line-height:1.1}.card .ft{margin-top:auto;border-top:1px solid var(--line);padding:4px 18px;display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:14.5px}
 .card .ft label{display:flex;gap:8px;align-items:center;min-height:44px;font-weight:600}
 .ev{display:inline-flex;gap:8px;align-items:center;font-size:14.5px;font-weight:650}.ev i{width:12px;height:12px;border-radius:50%;border:3px solid currentColor;flex:none}
-.ev.independent{color:var(--good)}.ev.independent i{background:currentColor}.ev.agency{color:var(--link)}.ev.agency i{background:linear-gradient(90deg,currentColor 50%,transparent 50%)}.ev.press{color:var(--mute)}.ev.mixed{color:var(--warn)}.ev.mixed i{border-radius:2px}
+.ev.independent{color:var(--good)}.ev.independent i{background:currentColor}.ev.agency{color:var(--link)}.ev.agency i{background:linear-gradient(90deg,currentColor 50%,transparent 50%)}.ev.press{color:var(--mute)}.ev.mixed{color:var(--warn)}.ev.mixed i{border-radius:2px}.ev.vendor{color:var(--warn)}.ev.vendor i{border-style:dotted}
 .inp{width:100%;min-height:48px;padding:10px 13px;border:2px solid var(--edge);border-radius:var(--r);background:var(--sheet);color:var(--ink);font-size:16px}textarea.inp{min-height:104px;resize:vertical;line-height:1.5}select.inp{appearance:auto}
 .find{display:flex;gap:8px;max-width:680px}.seg{display:flex;flex-wrap:wrap;gap:0 24px;border-bottom:1px solid var(--line);margin:22px 0 26px}.seg button{border:0;background:none;min-height:46px;padding:8px 0;font-weight:650;border-bottom:4px solid transparent;margin-bottom:-1px}.seg button[aria-pressed=true]{border-color:var(--mark)}
 .ans{background:var(--wash);border-radius:var(--r);padding:22px 24px;margin-bottom:30px}.ans li{font-family:var(--serif);font-size:18.5px;line-height:1.5;margin-top:12px;max-width:72ch}.ans li a{font-family:var(--sans);font-size:15px;font-weight:650;white-space:normal}
@@ -198,3 +198,6 @@ legend{padding:0}
 .wrong,.box,.ans,.tray,.tour,.nums .k,.idx.cases li,.steps li,.heat td span,.demo,.manila,.hero,.cov,.field{border:1px solid CanvasText}
 .fit.no li::before{background:CanvasText;forced-color-adjust:none}.fit li::before{border-color:CanvasText}
 }
+
+.disc{background:var(--tint);color:var(--ontint);border-radius:var(--r);padding:12px 14px;margin-top:14px;font-size:15.5px;line-height:1.45}
+.prose .film{margin-top:16px}.cs{list-style:decimal;padding-inline-start:22px;margin-top:14px}.cs li{padding:3px 0;line-height:1.45}

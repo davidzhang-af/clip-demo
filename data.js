@@ -1,8 +1,8 @@
 /* CLIP content. Every case here is summarized from the public sources listed on it.
-   Facts were checked against those sources on December 26, 2026.
+   Facts were checked against those sources on December 28, 2026, and by a second, independent check the same day.
    "steps", "fits" and "skip" are the editor's reading of the sources, and the page says so. */
 
-const CHECKED = '2026-12-26';
+const CHECKED = '2026-12-28';
 
 const DOMAINS = [
   { id: 'acq', name: 'Acquisition', ink: '#fff', bg: 'var(--d-acq)' },
@@ -20,7 +20,8 @@ const EVIDENCE = {
   independent: { name: 'Independent review', note: 'An auditor or evaluation office outside the program reported the result.' },
   mixed: { name: 'Mixed evidence', note: 'The program and an independent evaluation point in different directions. Read both.' },
   agency: { name: 'Agency reported', note: 'The agency that ran it published the result. No outside review was found.' },
-  press: { name: 'Press reported', note: 'Reporters published the result, quoting agency officials by name.' }
+  press: { name: 'Press reported', note: 'Reporters published the result, quoting agency officials by name.' },
+  vendor: { name: 'Company reported', note: 'The company that sells the tool published the result. Ask the agency before you rely on it.' }
 };
 
 /* How far has the practice traveled? */
@@ -48,7 +49,7 @@ const CASES = [
   steps: [
     ['Borrow two or three experts at or above the grade you are hiring', 'Get their supervisor to agree to the hours in writing.'],
     ['Hold a two day workshop to write the job analysis', 'Experts name the skills. Human resources keeps it within the rules.'],
-    ['Replace the self rating with two pass or fail checks', 'A resume and work sample review, then a structured interview.'],
+    ['Replace the self rating with a resume review and two pass or fail tests', 'A resume and work sample review, then a structured interview.'],
     ['Apply veterans preference after the checks', 'Only people who passed are ranked.'],
     ['Share the list with other offices', 'Qualified people stay available for other selections.']
   ],
@@ -71,11 +72,11 @@ const CASES = [
   title: 'Renew a passport online, after the first try failed',
   agency: 'Department of State', where: 'Bureau of Consular Affairs',
   big: '7.3 million', bigSrc: 0, bigLabel: 'passports issued through the online system by May 2026',
-  summary: 'The first launch replaced everything and was paused. The second replaced only the part the public sees, and it stuck.',
+  summary: 'The first launch tried to replace everything and was paused. The second replaced only the part the public sees, and it stuck.',
   evidence: 'press', stage: 2, newest: '2026-05',
   tags: ['digital service', 'customer experience', 'forms', 'human centered design', 'launch'],
   challenge: 'Renewing a passport was a paper process, and the department handles more than 24 million passports a year. A 2022 pilot took more than 500,000 applications and was paused in early 2023. A former employee said adjudicators were not consulted and applications got lost in work queues.',
-  did: 'The team started over with frontline staff in the room. They replaced only the public side and left most of the back office system as it was, so staff did not have to change how they work. In June 2024 they reopened with a limited number of applications each day and raised it as problems were fixed.',
+  did: 'The team started over with frontline staff in the room. They replaced only the public side and left most of the back office system as it was, so staff did not have to change how they work. In June 2024 they reopened with a limited number of applications each day and planned to raise it over time.',
   changed: 'Officials say renewing takes about 20 minutes, down from 40. More than half of renewals now come in online, and 94 percent of users rated it positively in government surveys.',
   wrong: 'The first version tried to replace the whole system at once, with requirements handed to developers and little input from the people who process applications. Several people and teams behind the second launch are now gone, so plan for who will own yours.',
   steps: [
@@ -104,18 +105,18 @@ const CASES = [
   agency: 'Internal Revenue Service', where: 'Office of the Chief Procurement Officer',
   big: '25 days', bigSrc: 2, bigLabel: 'from request for information to award, down from 35',
   summary: 'Several vendors get a small first contract. Each phase is a chance to stop, and only what works gets more money.',
-  evidence: 'press', stage: 2, newest: '2022-01',
+  evidence: 'press', stage: 2, newest: '2026-06',
   tags: ['procurement', 'phased funding', 'prototype', 'modular contracting', 'challenge statement', 'vendor'],
   challenge: 'The IRS could buy technology, but testing it first was slow. Under the usual rules, a pilot that worked rarely let the agency simply keep funding the same firm. The agency also lacked the special contracting authorities that some departments use for prototypes.',
   did: 'The procurement office used ordinary Federal Acquisition Regulation flexibilities to publish a problem instead of a specification. Vendors sent a short proposal, and some were invited to present. Several won small first awards. At the end of each phase the IRS could fund all, some or none of them.',
   changed: 'The first round went from solicitation to five awards in three weeks, for $25,000 in total. Two firms kept their funding and cut the time to correct contract data by roughly 30 to 80 percent. By early 2022 the program had drawn more than 420 proposals.',
-  wrong: 'The first tools went live 96 days after award. The goal was 90. The team had held off on security clearances for all five firms to save money, and said it would start some on the first day next time.',
+  wrong: 'The first tools went live 96 days after award. The goal was 90. The team had held off on security clearances for all five firms to save money, and said it would probably start some on the first day next time.',
   steps: [
     ['Write the problem on one page', 'Say what is broken and how you will know it is fixed. Leave the solution out.'],
     ['Ask for a short proposal, then a presentation', 'Give feedback in weeks.'],
     ['Make several small first awards', 'The first IRS phase totaled $25,000 across five firms.'],
     ['Set the stop or go test before each phase starts', 'Tell vendors what earns the next phase.'],
-    ['Start clearances on day one', 'This is what the IRS said it would change.']
+    ['Start clearances on day one', 'This is what the IRS said it would probably change.']
   ],
   fits: ['The market is moving faster than your requirements', 'You can test with a small amount of real data'],
   skip: ['You already know exactly what you need', 'Funding is not in hand. The program does not come with money'],
@@ -123,9 +124,10 @@ const CASES = [
   allies: ['Contracting officer', 'Program owner with funding', 'Security office', 'Legal'],
   facts: [['3 weeks', 'from solicitation to five first awards', 1], ['96 days', 'to working tools, against a goal of 90', 1], ['30 to 80%', 'less time to correct contract data', 1]],
   sources: [
-    { t: 'About Pilot IRS', p: 'Internal Revenue Service', d: 'Undated', u: 'https://www.irs.gov/about-irs/procurement/about-pilot-irs', k: 'Agency' },
+    { t: 'About Pilot IRS', p: 'Internal Revenue Service', d: 'June 2026', u: 'https://www.irs.gov/about-irs/procurement/about-pilot-irs', k: 'Agency' },
     { t: 'Pilot IRS to return with new focus areas', p: 'Nextgov', d: 'March 2020', u: 'https://www.nextgov.com/emerging-tech/2020/03/pilot-irs-return-new-focus-areas-and-significantly-more-funding/163526', k: 'Press' },
-    { t: 'IRS uses streamlined procurement for digitalization', p: 'FedScoop', d: 'January 2022', u: 'https://fedscoop.com/pilot-irs-digitalization-issues/', k: 'Press' }
+    { t: 'IRS uses streamlined procurement for digitalization', p: 'FedScoop', d: 'January 2022', u: 'https://fedscoop.com/pilot-irs-digitalization-issues/', k: 'Press' },
+    { t: 'Pilot IRS solicitation, 2019', p: 'the Internal Revenue Service, hosted by FAI', d: 'August 2019', u: 'https://www.fai.gov/sites/fai/files/periodic_table/Pilot_IRS.pdf', k: 'Agency' }
   ],
   contact: { t: 'Pilot IRS program page', u: 'https://www.irs.gov/about-irs/procurement/about-pilot-irs' },
   also: ['pilot-rfp', 'pilot-template', 'ptai', 'techfar']
@@ -136,7 +138,7 @@ const CASES = [
   title: 'Log in without a password anyone can steal',
   agency: 'Department of Agriculture', where: 'Identity, credential and access management',
   big: 'About 40,000', bigSrc: 0, bigLabel: 'registered users sign in with no password to phish',
-  summary: 'Seasonal staff and lab workers could not use a PIV card. USDA gave them a sign in that works the same way and cannot be phished.',
+  summary: 'Seasonal staff and lab workers could not use a PIV card. USDA gave them a sign in with the same protection that resists phishing.',
   evidence: 'agency', stage: 2, newest: '2024-11',
   tags: ['phishing', 'login', 'mfa', 'zero trust', 'identity', 'fido', 'security key'],
   challenge: 'USDA has more than 130,000 employees. Seasonal staff cannot get a PIV card, and cards do not survive the decontamination that some lab workers go through. Staff without a card had waivers to use a name and password, which became an unacceptable risk.',
@@ -198,19 +200,19 @@ const CASES = [
   task: 'Spread a proven safety practice to every site',
   title: 'Put the antidote where the emergency happens',
   agency: 'Department of Veterans Affairs', where: 'Veterans Health Administration',
-  big: '7,200+', bigSrc: 0, bigLabel: 'overdose reversals formally documented',
-  summary: 'One Boston hospital put naloxone with patients, police and defibrillator cabinets. Then VA took it everywhere.',
-  evidence: 'agency', stage: 4, newest: '2026-02',
+  big: '7,200+', bigSrc: 0, bigLabel: 'overdose reversals documented across VA’s whole naloxone program',
+  summary: 'VA Boston put naloxone with patients, police and defibrillator cabinets. Then VA took it everywhere.',
+  evidence: 'agency', stage: 4, newest: '2026-03',
   tags: ['patient safety', 'scaling', 'diffusion', 'overdose', 'champions'],
   challenge: 'Veterans are twice as likely as others to die from an accidental overdose. Naloxone can reverse an opioid overdose, but only if someone nearby has it in time.',
   did: 'VA Boston used three parts together: training and naloxone for patients at risk, naloxone carried by VA police, and naloxone inside defibrillator cabinets. In 2018 VA asked every facility to adopt it and to name a champion and a backup.',
-  changed: 'VA reports more than 7,200 documented reversals, and naloxone in 6,852 high risk locations across all 1,364 facilities.',
+  changed: 'VA reports more than 7,200 documented reversals across its whole naloxone program, and naloxone in 6,852 high risk locations across all 1,364 facilities.',
   wrong: 'VA’s own tracker lists 100 successful adoptions, 50 in progress and 4 unsuccessful, as of its last update in 2024. In Boston, 119 of 134 reversals came from naloxone given to patients. Two came from cabinets. The visible part of the program was not the part that did most of the work.',
   steps: [
     ['Prove it at one site with all the parts together', 'Boston ran all three before VA scaled it.'],
     ['Count results by part', 'You will learn which one carries the result.'],
     ['Require a named champion and a backup at each site', 'VA’s 2018 memo required both.'],
-    ['Send a toolkit, not a memo', 'VA published one for cabinets and one for police.'],
+    ['Send a toolkit with the memo', 'VA published one for cabinets and one for police.'],
     ['Track sites that did not succeed, and ask why', 'VA counts unsuccessful adoptions in public.']
   ],
   fits: ['One site has a measured result', 'You can name a responsible person at every site'],
@@ -219,7 +221,7 @@ const CASES = [
   allies: ['Site champion', 'Facility leadership', 'Safety office', 'Pharmacy or supply'],
   facts: [['6,852', 'high risk locations equipped', 0], ['119 of 134', 'Boston reversals came from naloxone given to patients', 1], ['100, 50 and 4', 'adoptions that succeeded, are in progress and were unsuccessful', 1]],
   sources: [
-    { t: 'VA reaches lifesaving naloxone availability', p: 'VA News', d: '2026', u: 'https://news.va.gov/145559/va-reaches-lifesaving-naloxone-availability/', k: 'Agency' },
+    { t: 'VA reaches milestones in lifesaving naloxone availability', p: 'VA News', d: 'March 2026', u: 'https://news.va.gov/145559/va-reaches-lifesaving-naloxone-availability/', k: 'Agency' },
     { t: 'VHA Rapid Naloxone', p: 'VA Diffusion Marketplace', d: 'March 2024', u: 'https://marketplace.va.gov/innovations/vha-rapid-naloxone', k: 'Agency' },
     { t: 'AED cabinet naloxone toolkit', p: 'Veterans Health Administration', d: 'Undated', u: 'https://ci2i.research.va.gov/CI2IRESEARCH/docs/VHA_AED_Cabinet_Naloxone_Toolkit.pdf', k: 'Agency' }
   ],
@@ -234,16 +236,16 @@ const CASES = [
   agency: 'NOAA', where: 'NOAA Open Data Dissemination',
   big: '130% more', bigSrc: 0, bigLabel: 'use of weather radar data, with half the load on NOAA’s own system',
   summary: 'Cloud companies host copies of NOAA data at no charge to the public. NOAA supplies the data and the expertise.',
-  evidence: 'agency', stage: 2, newest: 'undated',
+  evidence: 'agency', stage: 2, newest: '2023-09',
   tags: ['open data', 'cloud', 'partnership', 'CRADA', 'agreements', 'public access'],
   challenge: 'NOAA’s data grew faster than its budget and bandwidth for sharing it. Only a small part was easy for the public to reach.',
-  did: 'In April 2015 NOAA signed three year research agreements with five partners. They could host any NOAA open data free to the public and charge for services built on top. A cooperative research institute acts as the broker that moves and certifies the data. In 2019 NOAA turned the experiment into ten year contracts with three cloud companies.',
-  changed: 'More than 150 datasets moved during the research phase. Radar data use rose 130 percent while the load on NOAA’s access system fell by half, and partners now fill 80 percent of archive orders.',
+  did: 'In April 2015 NOAA signed three year research agreements with five partners. They could host any NOAA open data free to the public and charge for services built on top. A cooperative research institute acts as the broker that moves the data and certifies selected holdings. In 2019 NOAA turned the experiment into ten year contracts with three cloud companies.',
+  changed: 'More than 150 datasets moved during the research phase. Radar data use rose 130 percent while the load on NOAA’s access system fell by half, and partners filled 80 percent of archive orders.',
   wrong: 'The agreements did not require partners to report detailed usage, so NOAA says its numbers are incomplete. Ask for usage data before you sign. The partners also said the most valuable part of the project was access to NOAA’s experts, so budget for their time.',
   steps: [
     ['Test the idea with a research agreement', 'NOAA learned for four years before it wrote a contract.'],
     ['Let partners choose which data to take', 'Demand shows you what matters.'],
-    ['Put a trusted broker between you and the clouds', 'One copy leaves your network, and it is certified.'],
+    ['Put a trusted broker between you and the clouds', 'One copy leaves your network, and selected data is certified.'],
     ['Write usage reporting into the agreement', 'This is the gap NOAA names itself.'],
     ['Turn it into a contract once it works', 'Compete it, with more than one provider.']
   ],
@@ -251,10 +253,10 @@ const CASES = [
   skip: ['The data carries privacy or release limits', 'Nobody outside has asked for it'],
   measure: 'Data served by partners, load on your own system, and new users',
   allies: ['Chief data officer', 'Contracting officer', 'Legal', 'Data stewards'],
-  facts: [['150+', 'datasets moved in the research phase', 0], ['80%', 'of archive orders filled by partners', 0], ['10 years', 'length of the contracts that followed', 1]],
+  facts: [['150+', 'datasets moved in the research phase', 0], ['80%', 'of radar archive orders filled by partners in the research phase', 0], ['10 years', 'length of the contracts that followed', 1]],
   sources: [
-    { t: 'Evolution of the NODD program', p: 'NOAA', d: 'Undated', u: 'https://www.noaa.gov/nodd/about', k: 'Agency' },
-    { t: 'NODD frequently asked questions', p: 'NOAA', d: 'Undated', u: 'https://www.noaa.gov/node/5943', k: 'Agency' },
+    { t: 'Evolution of the NODD program', p: 'NOAA', d: 'August 2023', u: 'https://www.noaa.gov/nodd/about', k: 'Agency' },
+    { t: 'NODD frequently asked questions', p: 'NOAA', d: 'September 2023', u: 'https://www.noaa.gov/node/5943', k: 'Agency' },
     { t: 'Sharing big data without breaking the bank', p: 'Route Fifty', d: 'October 2019', u: 'https://www.route-fifty.com/infrastructure/2019/10/sharing-big-data-without-breaking-the-bank/297787', k: 'Press' }
   ],
   contact: { t: 'NODD team page', u: 'https://www.noaa.gov/information-technology/open-data-dissemination' },
@@ -265,13 +267,13 @@ const CASES = [
   task: 'Finish a mountain of repetitive paperwork',
   title: 'A year of contract changes in three days',
   agency: 'Internal Revenue Service', where: 'Office of the Chief Procurement Officer',
-  big: '3 days', bigSrc: 0, bigLabel: 'to modify contracts that would have taken more than a year of work hours',
+  big: '3 days', bigSrc: 0, bigLabel: 'to modify contracts that would have taken about a year of work hours',
   summary: 'With nine days to a legal deadline, the IRS gave an existing software bot a new job.',
   evidence: 'agency', stage: 1, newest: '2021-03',
   tags: ['automation', 'robotic process automation', 'bot', 'contract modification', 'section 889', 'paperwork'],
   challenge: 'A new law on telecommunications equipment meant contracts had to change. The IRS had about 2,700 active contracts, nine days left and about two hours of work for each change.',
   did: 'Staff used product codes to cut the list to 1,466 contracts. Then they took a bot that already corrected contract data and tested it on the new task. They ran it outside the normal routing system and gave each contract a unique identifier so every change could be traced.',
-  changed: 'The bot finished in three days. Contracting staff stayed on pandemic purchases and year end work.',
+  changed: 'The bot finished in three days. That freed contracting staff for pandemic purchases and year end work.',
   wrong: 'The IRS still missed the August 13 deadline. It wrote to contractors to explain and opened a mailbox for questions. Staff had objected to using the bot without more testing, and the procurement chief said those concerns had merit and used them to list the risks.',
   steps: [
     ['Shrink the list first', 'Product codes removed almost half of the contracts.'],
@@ -291,6 +293,31 @@ const CASES = [
   ],
   contact: { t: 'IRS procurement', u: 'https://www.irs.gov/about-irs/procurement/about-pilot-irs' },
   also: ['ptai']
+},
+{
+  id: 'aframe-one', art: 'draft', domain: 'acq', year: 2024, task: 'Write a work statement without a blank page',
+  title: 'Let software write the first draft and leave the decisions blank', agency: 'A-Frame Solutions, with IRS and NOAA users', where: '',
+  big: '1.5 hours', bigSrc: 0, bigLabel: 'to write a 24 page work statement that usually took one IRS user 8',
+  summary: 'A tool drafts from an office’s own material and marks what a person still has to decide. One IRS user cut a day of writing to an hour and a half.',
+  evidence: 'vendor', stage: 2, newest: '2026-12', tags: ['work statement', 'performance work statement', 'pws', 'statement of work', 'drafting', 'acquisition package', 'status reports', 'data call', 'si'],
+  disclose: 'A-Frame Solutions sells this software, and its chief executive made this demo.',
+  challenge: 'A purchase passes through many tools. The work statement is written in one, the estimate in another and the status in a third, so the same facts are typed again and again. When an experienced person leaves, the reasons behind the work leave too.',
+  did: 'A-Frame Solutions, started by three former federal contracting officers, put drafting, review and tracking on one record. The software drafts from an office’s templates, past awards and the Federal Acquisition Regulation, and suggests edits. A person accepts or rejects each one. The company says the IRS used it under a Treasury authority to operate, and that NOAA used it to track purchases and evaluate offers. Federal spending records show the Interior Department bought its evaluation software in 2020.',
+  changed: 'One IRS contracting professional finished a 24 page work statement in 1.5 hours, a job that usually took 8. An IRS contracting officer’s representative went from 4 hours to 1 on review tasks. A NOAA contract specialist went from an hour a week on status requests to 3 minutes.',
+  wrong: 'These are quotes from single users, chosen by the company. Nobody outside has measured them. A security approval at one agency does not cover the next, and the FedRAMP listing was still in process in December 2026. When we tried the free version with a made up requirement, the draft added things we never asked for, such as two years of record keeping. Its own review caught that. It did not catch a deadline that had grown from “scanned” to “scanned and returned”.',
+  steps: [['Write down what you have already decided', 'Place, dates and quality levels. Leave the rest open.'], ['Draft from your own templates and past awards', 'Reuse work your office already trusts.'], ['Make the tool mark what it does not know', 'In our test it left 9 decisions open, such as where the work happens.'], ['Read every line against what you wrote', 'Look for deadlines that grew and duties nobody asked for.'], ['Time it before and after', 'Nobody has measured this across a whole office. You could be the first.']],
+  fits: ['Several people write or review the same kinds of documents', 'Your past work statements are good enough to reuse'], skip: ['Nobody has time to check the draft', 'You cannot start until a tool has a finished FedRAMP authorization'],
+  measure: 'Hours from a requirement to a draft ready for review, and the number of changes made in review', allies: ['Contracting officer', 'Program office', 'Information security', 'Legal'],
+  facts: [['4 hours to 1', 'for one IRS contracting officer’s representative to review a package', 1], ['1 hour to 3 minutes', 'a week on status requests, for one NOAA contract specialist', 0], ['74 seconds', 'for the free version to draft three sample documents when we tried it', 2]],
+  sources: [
+    { t: 'What users say', p: 'A-Frame Solutions', d: 'December 2026', u: 'https://www.aframesolutions.com/', k: 'Vendor' },
+    { t: 'A-Frame One white paper', p: 'A-Frame Solutions', d: 'December 2026', u: 'https://www.aframesolutions.com/A-Frame-One-Whitepaper.pdf', k: 'Vendor' },
+    { t: 'Free work statement builder, tried December 28, 2026', p: 'A-Frame Solutions', d: 'December 2026', u: 'https://www.aframesolutions.com/build', k: 'Vendor' },
+    { t: 'FedRAMP Marketplace listing', p: 'FedRAMP', d: 'December 2026', u: 'https://www.fedramp.gov/marketplace/products/FR2531142081/', k: 'Agency' },
+    { t: 'Interior Department order for source selection software', p: 'USAspending.gov', d: 'June 2020', u: 'https://www.usaspending.gov/award/CONT_AWD_140D7020F0058_1406_47QRAA18D003H_4732', k: 'Agency' }
+  ],
+  clip: { length: '46 seconds', src: 'video/aframe-build.mp4', poster: 'video/aframe-build.jpg', label: 'The free A-Frame One builder drafting a sample work statement', steps: ['Describe the need in plain words.', 'The tool drafts a work statement, a requirements summary and a surveillance plan.', 'It lists 9 decisions it will not make.', 'It tags what you said and what is missing.', 'A second pass flags what it added on its own.'] },
+  contact: { t: 'A-Frame Solutions', u: 'https://www.aframesolutions.com/about' }, also: []
 },
 {
   id: 'telecom-exit', art: 'meter', domain: 'network', year: 2026,
@@ -327,13 +354,13 @@ const CASES = [
 {
   id: 'open-sprints', art: 'sprint', domain: 'emerging', year: 2016,
   task: 'Get industry to build with your open data',
-  title: 'Twelve weeks from open data to a working product',
+  title: 'Twelve to fourteen weeks from open data to a prototype',
   agency: 'U.S. Census Bureau', where: 'Census Open Innovation Labs',
   big: '200+', bigSrc: 1, bigLabel: 'digital products built in sprints with companies, universities and communities',
-  summary: 'An agency brings a hard problem and open data. Outside teams build something real in 12 to 14 weeks.',
+  summary: 'An agency brings a hard problem and open data. Outside teams build an early product in 12 to 14 weeks.',
   evidence: 'agency', stage: 3, newest: 'undated',
   tags: ['open innovation', 'sprint', 'industry collaboration', 'open data', 'prototype', 'partnership'],
-  challenge: 'Government data is public, but few people know it exists or how to use it. Agencies have problems that outside teams could help with and no easy way to ask.',
+  challenge: 'Government data is public but underused. Agencies have problems that outside teams could help with and no easy way to ask.',
   did: 'The Opportunity Project runs sprints of 12 to 14 weeks. Agencies, companies, universities and community groups work together to turn open data into early products that address a national problem.',
   changed: 'More than 200 products have come out of the program since 2016, on topics from the opioid crisis to flood planning. The method is published as a toolkit so any agency can run its own.',
   wrong: 'The public pages count products that were built. The pages we read do not say how many are still in use, so agree on how you will check a year later.',
@@ -362,7 +389,7 @@ const CASES = [
 const QUEUED = {
   id: 'happen', art: 'brush', domain: 'health', year: 2016,
   task: 'Prevent a costly complication with a simple routine',
-  title: 'Twice a day toothbrushing that prevents pneumonia',
+  title: 'Twice a day toothbrushing to help prevent pneumonia',
   agency: 'Department of Veterans Affairs', where: 'Salem VA Medical Center, then nationwide',
   big: '155', bigSrc: 0, bigLabel: 'successful adoptions across VA sites',
   summary: 'Staff offer every patient help brushing twice a day. Sites report fewer cases of hospital pneumonia.',
@@ -383,7 +410,7 @@ const QUEUED = {
   skip: ['You cannot count cases before and after'],
   measure: 'Cases per 1,000 patient days, and share of days when care was given twice',
   allies: ['Nurse manager', 'Infection control', 'Supply', 'Dental service'],
-  facts: [['40 to 60%', 'fewer cases reported by sites using it', 0], ['3 months', 'to get started', 0], ['$58,000', 'median direct care cost of one case', 0]],
+  facts: [['40 to 60%', 'fewer cases reported by sites using it', 0], ['3 months', 'to be up and running', 0], ['$58,000', 'median direct care cost of one case', 0]],
   sources: [{ t: 'Hospital acquired pneumonia prevention by engaging nurses (HAPPEN)', p: 'VA Diffusion Marketplace', d: 'September 2024', u: 'https://marketplace.va.gov/innovations/project-happen', k: 'Agency' }],
   contact: { t: 'HAPPEN team, through the Marketplace', u: 'https://marketplace.va.gov/innovations/project-happen' },
   reuse: { ok: 155, prog: 0, stop: 0, src: 'VA Diffusion Marketplace, page updated September 2024' },
@@ -455,8 +482,8 @@ const SYNONYMS = [
 const TASK_PROMPTS = ['speed up hiring', 'buy software faster', 'stop phishing', 'customer journey map', 'use SI to find fraud', 'scale a pilot'];
 
 /* The video on the Video page. Times are in seconds. */
-const VIDEO = { length: '2 minutes', steps: [
-  [0, 'Search in everyday words', 'Type the problem. No special terms needed.'],
+const VIDEO = { length: 'A little over 2 minutes', steps: [
+  [0.0, 'Search in everyday words', 'Type the problem. No special terms needed.'],
   [9.2, 'Get a real case', 'The answer is copied from the case and names its source.'],
   [13.8, 'Clip it', 'Save a case to My clips.'],
   [18.5, 'See what changed', 'Results come with links to check them.'],
@@ -466,8 +493,9 @@ const VIDEO = { length: '2 minutes', steps: [
   [54.1, 'Make a pilot plan', 'Steps, owners and a target, ready to copy.'],
   [68.2, 'Report back', 'Say whether it worked, for the next team.'],
   [79.7, 'Share a case safely', 'Sensitive content is caught as you type.'],
-  [88.8, 'Two people approve it', 'Nothing goes live on one opinion.'],
-  [105.1, 'Keep it current', 'Stewards see old sources and missing topics.']
+  [88.7, 'Two people approve it', 'Nothing goes live on one opinion.'],
+  [105.0, 'Keep it current', 'Stewards see old sources and missing topics.'],
+  [116.6, 'Pick the look', 'The same cases and features in five designs.']
 ] };
 
 /* What the Accessibility page says. Keep it true: change it only after a check is run again. */
