@@ -4,4 +4,6 @@ CLIP is the Curated Library of Innovation Practices. This is a working prototype
 
 The site is static. Open `index.html` or serve the folder. Anything a visitor adds stays in their own browser.
 
+It comes in five designs over the same pages: Folder, Briefing, Workbench, Agency and Poster. Pick one on the page, or link to one with `?design=workbench`. `?design=any` gives each visitor one at random. `palettes.css` holds the colors, `style.css` the base layout and `designs.css` the other four designs.
+
 Case summaries come from the public sources linked on each page. The agencies have not reviewed them.

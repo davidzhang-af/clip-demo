@@ -5,14 +5,14 @@
 const CHECKED = '2026-12-26';
 
 const DOMAINS = [
-  { id: 'acq', name: 'Acquisition', ink: '#fff', bg: '#333E98' },
-  { id: 'cyber', name: 'Cybersecurity', ink: '#fff', bg: '#171C4F' },
-  { id: 'emerging', name: 'Emerging technology and SI', ink: '#fff', bg: '#5B3F9B' },
-  { id: 'health', name: 'Health', ink: '#fff', bg: '#0B6B68' },
-  { id: 'it', name: 'IT modernization', ink: '#fff', bg: '#1C66A8' },
-  { id: 'network', name: 'Networking and telecom', ink: '#fff', bg: '#46536E' },
-  { id: 'service', name: 'Service delivery', ink: '#fff', bg: '#C4202E' },
-  { id: 'talent', name: 'Talent', ink: '#20160A', bg: '#E5AC36' }
+  { id: 'acq', name: 'Acquisition', ink: '#fff', bg: 'var(--d-acq)' },
+  { id: 'cyber', name: 'Cybersecurity', ink: '#fff', bg: 'var(--d-cyber)' },
+  { id: 'emerging', name: 'Emerging technology and SI', ink: '#fff', bg: 'var(--d-emerging)' },
+  { id: 'health', name: 'Health', ink: '#fff', bg: 'var(--d-health)' },
+  { id: 'it', name: 'IT modernization', ink: '#fff', bg: 'var(--d-it)' },
+  { id: 'network', name: 'Networking and telecom', ink: '#fff', bg: 'var(--d-network)' },
+  { id: 'service', name: 'Service delivery', ink: '#fff', bg: 'var(--d-service)' },
+  { id: 'talent', name: 'Talent', ink: '#20160A', bg: 'var(--d-talent)' }
 ];
 
 /* How strong is the source behind the headline result? */
@@ -94,7 +94,7 @@ const CASES = [
     { t: 'How State finally got online passport renewal to stick', p: 'Government Executive', d: 'May 2026', u: 'https://www.govexec.com/technology/2026/05/state-department-build-success-online-passport-renewal/413330/', k: 'Press' },
     { t: 'State Department launches limited online passport renewal', p: 'Nextgov/FCW', d: 'June 2024', u: 'https://www.nextgov.com/digital-government/2024/06/state-department-launches-limited-online-passport-renewal/397363/', k: 'Press' }
   ],
-  contact: { t: 'Passport Services at travel.state.gov', u: 'https://travel.state.gov/' },
+  contact: { t: 'Passport help on USA.gov, with links to the State Department', u: 'https://www.usa.gov/passport' },
   also: ['hcd-guide', 'uswds', 'playbook']
 },
 {
@@ -106,7 +106,7 @@ const CASES = [
   summary: 'Several vendors get a small first contract. Each phase is a chance to stop, and only what works gets more money.',
   evidence: 'press', stage: 2, newest: '2022-01',
   tags: ['procurement', 'phased funding', 'prototype', 'modular contracting', 'challenge statement', 'vendor'],
-  challenge: 'The IRS could buy technology, but testing it first was slow. A successful pilot often had to start over as a new competition. The agency also lacked the special contracting authorities that some departments use for prototypes.',
+  challenge: 'The IRS could buy technology, but testing it first was slow. Under the usual rules, a pilot that worked rarely let the agency simply keep funding the same firm. The agency also lacked the special contracting authorities that some departments use for prototypes.',
   did: 'The procurement office used ordinary Federal Acquisition Regulation flexibilities to publish a problem instead of a specification. Vendors sent a short proposal, and some were invited to present. Several won small first awards. At the end of each phase the IRS could fund all, some or none of them.',
   changed: 'The first round went from solicitation to five awards in three weeks, for $25,000 in total. Two firms kept their funding and cut the time to correct contract data by roughly 30 to 80 percent. By early 2022 the program had drawn more than 420 proposals.',
   wrong: 'The first tools went live 96 days after award. The goal was 90. The team had held off on security clearances for all five firms to save money, and said it would start some on the first day next time.',
@@ -139,7 +139,7 @@ const CASES = [
   summary: 'Seasonal staff and lab workers could not use a PIV card. USDA gave them a sign in that works the same way and cannot be phished.',
   evidence: 'agency', stage: 2, newest: '2024-11',
   tags: ['phishing', 'login', 'mfa', 'zero trust', 'identity', 'fido', 'security key'],
-  challenge: 'USDA has more than 130,000 employees. Seasonal staff cannot get a PIV card, and cards do not survive the decontamination that some lab workers go through. Those people had waivers to use a name and password, which became an unacceptable risk.',
+  challenge: 'USDA has more than 130,000 employees. Seasonal staff cannot get a PIV card, and cards do not survive the decontamination that some lab workers go through. Staff without a card had waivers to use a name and password, which became an unacceptable risk.',
   did: 'The identity team read its own list of waivers to find out who needed help. They tested two options, Windows Hello for Business and hardware security keys, and turned them on for four services: Windows sign in, Microsoft 365, the VPN and single sign on.',
   changed: 'About 40,000 registered users now sign in this way. Because single sign on was already in place, the change protected more than 600 applications without touching each one.',
   wrong: 'USDA credits work it had already done: one identity system, one sign on and a human resources record that says who works there. An agency without those has more to do first. USDA also warns against sweeping changes. Its rule is to always be piloting.',
@@ -147,7 +147,7 @@ const CASES = [
     ['Pull your list of password waivers', 'It tells you exactly who is exposed.'],
     ['Put the four big services behind one sign on', 'Desktop, email, VPN and web applications.'],
     ['Pilot with a small, technical, low risk group', 'Fix problems where the cost is low.'],
-    ['Offer two options', 'One tied to the device and one physical key for people who share or lose devices.'],
+    ['Offer two options', 'One built into the device and one physical key.'],
     ['Tie accounts to the human resources record', 'Access ends when employment does.']
   ],
   fits: ['You have one sign on in front of most applications', 'You carry a list of PIV exemptions'],
@@ -174,7 +174,7 @@ const CASES = [
   challenge: 'Treasury sends about 1.4 billion payments a year, worth more than $6.9 trillion. It says fraud and improper payments have increased since the pandemic.',
   did: 'The Office of Payment Integrity used machine learning to spot likely check fraud sooner. It also widened its risk screening, put high risk transactions first and changed how payments are scheduled.',
   changed: 'Treasury reported more than $4 billion prevented or recovered in fiscal year 2024, up from $652.7 million the year before. Four efforts add up to that total. The release ties $1 billion of it to machine learning.',
-  wrong: 'The $4 billion figure is often quoted as the result of machine learning. The release credits most of it to other work, including $2.5 billion from ranking high risk transactions. It gives no error rate and no cost, so ask for both before you copy it.',
+  wrong: 'The $4 billion figure is easy to misread as the result of machine learning. The release credits most of it to other work, including $2.5 billion from ranking high risk transactions. It gives no error rate and no cost, so ask for both before you copy it.',
   steps: [
     ['Start with one payment type and one known fraud pattern', 'Treasury’s machine learning result is about checks.'],
     ['Rank by risk before you buy a model', 'Ranking produced the largest share of Treasury’s total.'],
@@ -469,3 +469,20 @@ const VIDEO = { length: '2 minutes', steps: [
   [88.8, 'Two people approve it', 'Nothing goes live on one opinion.'],
   [105.1, 'Keep it current', 'Stewards see old sources and missing topics.']
 ] };
+
+/* What the Accessibility page says. Keep it true: change it only after a check is run again. */
+const ACCESS = {
+  done: [
+    ['Automated rules', 'Every page, in all five designs, light and dark, on a phone, a tablet and a desktop. No known failures of WCAG 2.2 levels A and AA. Automated rules find only some problems.'],
+    ['Keyboard only', 'Search, clip, compare, plan, share, review and the guided demo all work without a mouse, and the focus is always visible.'],
+    ['Zoom and spacing', 'Pages reflow at 400 percent zoom, and text does not get cut off when letter, word and line spacing are increased.'],
+    ['High contrast', 'Controls, focus and pressed buttons stay visible with Windows contrast themes.'],
+    ['Reading order', 'Headings, landmarks, names and announcements were read through with a screen reader simulator.'],
+    ['Video', 'It has no sound. The captions are in the picture, and the steps are written out under it.']
+  ],
+  todo: [
+    ['People who use assistive technology', 'Nobody who depends on a screen reader, magnifier, switch or voice control has tested it yet. That matters more than anything on the left.'],
+    ['Real screen readers', 'JAWS, NVDA and VoiceOver have not been run on it.'],
+    ['A Section 508 conformance report', 'The council would need one before this moves from a demo to a service.']
+  ]
+};
